@@ -1,0 +1,15 @@
+.city { --pill: var(--lime); --pill-ink: var(--night); position: relative; z-index: 2; height: 480vh; background: #03050d; color: var(--flour); }
+.city-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.city-stage { position: absolute; inset: 0; }
+.city-stage::after { content: ''; position: absolute; inset: 35% 0 0; background: radial-gradient(ellipse 52% 95% at 0 100%, rgb(3 5 13 / .78), transparent); }
+.city a { color: inherit; text-decoration: none; }
+.midnight, .awake { position: absolute; inset: auto var(--edge) clamp(1.8rem, 6vh, 3.6rem); }
+.midnight h2 { font-size: clamp(4.2rem, 9.5vw, 11rem); }
+.midnight p { font-size: 1.3125rem; margin-top: 1rem; }
+.awake { visibility: hidden; max-width: min(44vw, 46rem); }
+.awake h2 { font-size: clamp(2.7rem, 6vw, 6.4rem); text-wrap: balance; }
+.awake .actions { justify-content: flex-start; }
+@media (max-width: 860px) {
+  .awake { max-width: none; }
+  .midnight p { font-size: 1.125rem; }
+}
